@@ -47,13 +47,18 @@
                 </select>
             </div>
             <div>
-                <label for="sexo">Sexo</label>
-                <input id="sexo" type="radio">Femenino
-                <input id="sexo" type="radio">Masculino
+                <label for="Femenino">Femenino</label>
+                <input name="sexo" id="femenino" type="radio">
+                <label for="Masculino">Masculino</label>
+                <input name="sexo" id="masculino" type="radio">
             </div>
             <div>
                 <label for="descripción">Describase</label>
                 <textarea id="descripción" rows="5" cols="10" placeholder="Ingrese su descripción"></textarea>
+            </div>
+            <div>
+                <label for="archivo">Cargar imagen</label>
+                <input type="file" name="cargarimagen" id="archivo">
             </div>
             <button type="submit">Enviar</button>
         </form>
