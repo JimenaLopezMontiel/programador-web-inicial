@@ -4,33 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./stylesheet.css">
 </head>
 <body>
-    <h1>Formulario</h1>
-    <form>
-        <div>
-            <label for="Nombre">Nombre</label>
-            <input id="Nombre" type="text">
-        </div>
-        <div>
-            <label for="email">Email</label>
-            <input id="email" type="email">
-        </div>
-        <div>
-            <label for="país">Seleccione País</label>
-            <select id="país">
-                <option value="AR"> Argentina</option>
-                <option value="PE">Peru</option>
-                <option value="BO">Bolivia</option>
-                <option value="0" selected disabled>No seleccionado</option>
-            </select>
-        </div>
-        <div>
-            <label for="descripción">Describase</label>
-            <textarea id="descripción" rows="5" cols="10" placeholder="Ingrese su descripción"></textarea>
-        </div>
-        <button type="submit">Enviar</button>
-    </form>
-    <a href="./index.html">Volver a index</a>
+     <header>
+        <nav>
+            <a href="./index.html">INDEX</a>
+            <a href="./Conocenos.html">Conocenos
+                <ul>
+                    <li>
+                        <a href="./Página_1.html"></a>
+                    </li>
+                    <li>
+                        <a href="./Página_2.html"></a>
+                    </li>
+                    <li>
+                        <a href="./Página_3.html"></a>
+                    </li>
+                </ul>
+            </a>
+            <a href="./registro.html">Registro</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Formulario de registro</h1>
+        <form>
+            <div>
+                <label for="Nombre">Nombre</label>
+                <input id="Nombre" type="text">
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input id="email" type="email">
+            </div>
+            <div>
+                <label for="país">Seleccione País</label>
+                <select id="país">
+                    <option value="AR"> Argentina</option>
+                    <option value="PE">Peru</option>
+                    <option value="BO">Bolivia</option>
+                    <option value="0" selected disabled>No seleccionado</option>
+                </select>
+            </div>
+            <div>
+                <label for="descripción">Describase</label>
+                <textarea id="descripción" rows="5" cols="10" placeholder="Ingrese su descripción"></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+    <footer></footer>
 </body>
 </html>

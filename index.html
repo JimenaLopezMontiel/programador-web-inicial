@@ -4,39 +4,65 @@
     <meta charset="UTF-8"> <!--Configura el enconding de texto-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Sirve para el 'responsive', es decir cómo responde la página al tamaño de la pantalla donde está siendo visualizada-->
     <title>Mi web</title>
+    <link rel="stylesheet" href="./stylesheet.css">
 </head>
 <body> <!--Representa el cuerpo de la página, todo lo visible-->
-    <h1 id="título">Hola mundo, esta es mi primera página web</h1> <!--heading (encabezados): Sirve para hacer tìtulos en la página-->
-    <h2>estoy aprendiendo programación web inicial</h2>
-    <h3>Clase de elementos</h3>
+    <header>
+        <nav>
+            <a href="./index.html">INDEX</a>
+            <a href="./registro.html">Registro</a>
+            <a href="./Conocenos.html">Conocenos
+                <ul>
+                    <li>
+                        <a href="./Página_1.html">Página 1</a>
+                    </li>
+                    <li>
+                        <a href="./Página_2.html"> Página 2</a>
+                    </li>
+                    <li>
+                        <a href="./Página_3.html"> Página 3</a>
+                    </li>
+                </ul>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <h1 id="título" class="nombre-clase">Esto es un título H1</h1> <!--heading (encabezados): Sirve para hacer tìtulos en la página-->
+        <br>
+        <h2 class="título">Esto es un título H2</h2>
         <P>Esto es un párrafo Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eaque suscipit quod sint in tempore architecto voluptatum placeat laborum beatae velit inventore atque, labore earum dolorem ea quam officiis rerum eligendi.</P> <!-- parrafos -->
-<span>PRECIO: $500<span>(74% OFF)</span></span> <!-- elemento/texto decorativo -->
-<div>
-    <a href="https://www.mercadolibre.com.ar/" target="_blank">Ir a Mercado Libre</a> <!-- Elemento ancla: Nos permite hacer hipervínculos internos o externos -->
-</div>
-<div>
-    <a href="./Página2.html" target="_blank">IR a Página 2</a> <!-- Elemento de enrutamiento relativo que nos permite ir a un vínculo dentro de nuestra página -->
-<!-- el atributo target="_blanck" nos permite que nuestro vínculo se abra en una nueva pestaña-->
-</div>
-<div>
-    <a href="./registro.html" target="_blank">IR a Formulario</a>
-    <button> Aceptar</button>
-</div>
-<div>
-    <a href="./Estructura.html">Ir a Estructura</a>
-</div>
-<div>
-<video src="./Multimedia/384550_medium.mp4" height="500" width="500" controls autoplay muted loop></video>
-</div>
-<div>
-<audio src="./Multimedia/jmalraux2022-viento-119996.mp3" controls>Escuchar audio</Audio></audio>
-</div>
-<div>
-<iframe src="https://es.wikipedia.org/wiki/Viento" height="500" width="500"></iframe>
-</div>
-<div>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26290.209289502796!2d-58.61826761618637!3d-34.546562563140455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbc8711bf5b5f%3A0xd26bcd4e15a3229!2sCampo%20de%20Mayo%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1795650869165!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-</div>
+        <br>
+        <section>
+            <h3 class="nombre-clase">Esto es un titulo H3</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSShPf-3qeA03zp-mjehVX0uS6iv11itfGIyxQHzoCJ__zHjBeFVOilaDdH9YMPDqaYaGn4_t55rdHjUc4TcuVTcLF5H9naFsVdQ8hhtP8emg&s=10" alt="Flores" height="100" width="130">
+            <span>PRECIO: $500<span>(74% OFF)</span></span> <!-- elemento/texto decorativo -->
+            <a href="https://www.mercadolibre.com.ar/" target="_blank">Ir a Mercado Libre</a> <!-- Elemento ancla: Nos permite hacer hipervínculos internos o externos -->
+        </section>
+        <section>
+            <h3>Imagen y enlace relativos</h3>
+            <img src="./Multimedia/images.jpg" alt="imagen página dos" height="100" width="130">
+            <a href="./Página2.html" target="_blank">IR a Página 2</a> <!-- Elemento de enrutamiento relativo que nos permite ir a un vínculo dentro de nuestra página -->
+            <!-- el atributo target="_blanck" nos permite que nuestro vínculo se abra en una nueva pestaña-->
+        </section>
+        <section>
+            <h3>Esto es un video</h3>
+            <video src="./Multimedia/384550_medium.mp4" height="500" width="500" controls autoplay muted loop></video>
+        </section>
+        <section>
+            <h3>Esto es un audio</h3>
+            <audio src="./Multimedia/jmalraux2022-viento-119996.mp3" controls>Escuchar audio</Audio></audio>
+        </section>
+        <section>
+            <h3>Esto es un iframe de wikipedia</h3>
+            <iframe src="https://es.wikipedia.org/wiki/Viento" height="500" width="500"></iframe>
+        </section>
+    </main>
+    <footer>
+        <section>
+            <h3>Esto es un iframe de google maps</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26290.209289502796!2d-58.61826761618637!3d-34.546562563140455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbc8711bf5b5f%3A0xd26bcd4e15a3229!2sCampo%20de%20Mayo%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1795650869165!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </footer>    
 </body>
 </html>
 

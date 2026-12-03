@@ -1,5 +1,39 @@
+/*Selector universal, afecta a todos los elementos*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 /*Seleccionar todos los H2 y aplicarles color rojo*/
 h2{
     /*la propiedad color define el color de un texto, el valor red significa rojo*/
     color: red;
+}
+.nombre-clase{
+    color:white;
+    font-size: 20px;
+    background-color: black;
+}
+.título{
+    text-decoration: 1px solid underline red;
+    text-shadow: 0px 0px 10px black;
+    font-style: oblique 10deg;
+}
+.caja{
+    width: 200px; /*ancho*/
+    height: 200px;/*alto*/
+    background-color: red;
+    display: inline-block;
+    padding: 20px;
+    border: 4px dashed black;
+    margin-right: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0 10px 0 black, 0px 0 10px 0 black, 0px 0 10px 0 black;
+}
+.boton{
+    width: 50px;
+    height: 25px;
+}
+body{
+    background: rgb(218, 214, 214);
 }
