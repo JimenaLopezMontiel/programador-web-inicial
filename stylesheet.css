@@ -40,6 +40,8 @@ h2{
     background: rgb(218, 214, 214);
 }
 
+/*CLASE 7 FLEXBOX*/
+
 .caja-padre{
     background-color: violet;
     height: 100vh; /*viewportheiht, 100vh - 100% de la altura del viewport*/
@@ -204,8 +206,6 @@ nav a:hover{
     flex-direction: column;
     padding: 24px;
     color: white;
-    justify-content: ;
-
 }
 .header-contenido{
     display: flex;
@@ -222,6 +222,114 @@ nav a:hover{
 
 .body-contenido{
     justify-content: left;
-    padding-top: 15px;
-    padding-right: 100px;
+    padding-top: 10px;
+    padding-right: 180px;
+}
+
+/*CLASE 8 RESPONSIVE*/
+
+/*
+CSS VARIABLES
+Una variable sirve para guardar un valor, en este caso la variable --bg-color guarda el valor de background de mi pagina
+*/
+:root{
+    --dark-500: #1C1F25;
+    --dark-400: #212732;
+    --dark-300: #283044;
+    --dark-200: #373E52;
+
+    --text-color: #ffffff;
+}
+.body-clase-8{
+    background-color: var(--dark-500);
+}
+                                                                                                                                                                                                                                                                                                                                                                                                                            
+.header-clase-8{
+    width: 100%;
+    background-color: var(--dark-500);
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    color: var(--text-color);
+}
+
+
+.icono-header-clase-8{
+    padding: 10px;
+}
+
+.navegador-clase-8{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+    color: var(--text-color);
+    font-family: "inter", sans-serif;
+    font-size: 13px;
+    padding: 10px;
+
+}
+
+.navegador-clase-8 a{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    font-family: "inter", sans-serif;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.boton-sign-clase-8{
+
+    border: 0.5px solid var(--dark-200);
+    padding: 0 20px;
+    color: var(--text-color);
+    background-color: var(--dark-400);
+    border-radius: 7px;
+    font-family: "inter", sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    height: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.boton-header-clase-8{
+    display: none;
+    background-color: transparent;
+    color: var(--text-color);
+    border: none;
+    font-size: 13px;
+    padding: 0 10px;
+}
+
+.header-action-clase-8{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+@media screen and (max-width: 1025px){
+
+    .header__actions{
+        gap: 24px;
+    }
+
+    .navegador-clase-8{
+        /* 
+        display none hace que un elemento NO se renderice en pantalla
+        */
+        display: none;
+    }
+
+    .boton-header-clase-8{
+        display: flex;
+        background-color: transparent;
+        border: none;
+        color: var(--text-color);
+        font-size: 28px;
+    }
 }
